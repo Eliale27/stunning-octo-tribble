@@ -31,7 +31,7 @@ src/
   store/           estado global (zustand) e seletores derivados
   data/seed.ts     dados fictícios de demonstração
   lib/             tipos, utilitários (streak, níveis, revisão espaçada, frases)
-public/ingles/      app "Fala Aí!" para aprender inglês (PWA offline, sem build)
+public/ingles/      app "Inglês de Série": inglês por episódio de série (PWA offline, sem build)
 atc-voice/         projeto anterior deste repositório (PWA "ATC Voice"), preservado
 ```
 
@@ -58,13 +58,16 @@ O roteamento usa hash (`#/…`) e `base: './'`, então o build funciona em qualq
 
 O workflow em `.github/workflows/deploy-pages.yml` faz o build e publica `dist/` no GitHub Pages a cada push em `main`. O site fica em `https://eliale27.github.io/stunning-octo-tribble/`.
 
-## Fala Aí! — inglês offline
+## Inglês de Série — inglês com séries, offline
 
-App separado em `public/ingles/`, publicado em `https://eliale27.github.io/stunning-octo-tribble/ingles/`. É HTML/CSS/JS puro, sem dependências, e funciona sem internet depois de aberto uma vez (service worker). Pode ser instalado no celular pelo menu do navegador, em "Adicionar à tela inicial".
+App separado em `public/ingles/`, publicado em `https://eliale27.github.io/stunning-octo-tribble/ingles/`. É feito em HTML, CSS e JS puros, sem dependências, para quem já tem a base do inglês. Depois de aberto uma vez, funciona sem internet (service worker) e pode ser instalado no celular em "Adicionar à tela inicial".
 
-- 13 unidades (A1 a B1) com vocabulário, frases e dicas de gramática; o conteúdo fica em `public/ingles/data.js`
-- Exercícios: tradução, escuta, montar frases, completar, digitar, ligar pares e fala (o microfone precisa de internet)
-- Revisão espaçada com cartões, diálogos com respostas comentadas, dicionário com áudio, meta diária e sequência de dias
-- Progresso salvo no `localStorage`, com exportar e importar
+- Uma aula por episódio de Friends: temporada 1 completa, com 24 episódios e 192 expressões (phrasal verbs, gírias, expressões idiomáticas e vocabulário). Cada aula tem resumo, contexto cultural e frases de exemplo.
+- Prática com significado, completar frases, digitar a expressão, montar frases, ditado e pronúncia (o microfone precisa de internet).
+- Revisão espaçada com exercícios e cartões, glossário com filtro por tipo, meta diária e sequência de dias.
+- Progresso salvo no `localStorage`, com exportar e importar.
+- O conteúdo fica em `public/ingles/data.js`. Para adicionar uma temporada, inclua um novo objeto em `SEASONS`.
+
+É um material de estudo não oficial: resumos e frases de exemplo são originais e não reproduzem o roteiro.
 
 Para testar localmente: `python3 -m http.server -d public/ingles 8000`. Ao alterar arquivos, aumente `CACHE` em `public/ingles/sw.js` para os aparelhos receberem a atualização.
