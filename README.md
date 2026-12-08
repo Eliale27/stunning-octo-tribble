@@ -62,7 +62,7 @@ O workflow em `.github/workflows/deploy-pages.yml` faz o build e publica `dist/`
 
 App separado em `public/ingles/`, publicado em `https://eliale27.github.io/stunning-octo-tribble/ingles/`. É feito em HTML, CSS e JS puros, sem dependências, para quem já tem a base do inglês. Depois de aberto uma vez, funciona sem internet (service worker) e pode ser instalado no celular em "Adicionar à tela inicial".
 
-- Uma aula por episódio de Friends: temporadas 1 a 3 completas, com 73 episódios e 584 expressões (phrasal verbs, gírias, expressões idiomáticas e vocabulário). Cada aula tem resumo, contexto cultural e frases de exemplo.
+- Uma aula por episódio de Friends: temporadas 1 a 4 completas, com 97 episódios e 776 expressões (phrasal verbs, gírias, expressões idiomáticas e vocabulário). Cada aula tem resumo, contexto cultural e frases de exemplo.
 - Prática com significado, completar frases, digitar a expressão, montar frases, ditado e pronúncia (o microfone precisa de internet).
 - Revisão espaçada com exercícios e cartões, glossário com filtro por tipo, meta diária e sequência de dias.
 - Progresso salvo no `localStorage`, com exportar e importar.
