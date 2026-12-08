@@ -1,6 +1,6 @@
 // Guarda todos os arquivos do app no aparelho para funcionar sem internet.
 // Ao mudar qualquer arquivo, aumente a versão para os usuários receberem a atualização.
-const CACHE = 'serie-v6';
+const CACHE = 'serie-v7';
 const FILES = ['./', './index.html', './style.css', './data.js', './app.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
